@@ -1,5 +1,22 @@
 {
-  "scraped_at": "2026-12-20T01:50:15+00:00",
-  "count": 0,
-  "projects": []
+  "scraped_at": "2026-12-20T04:44:28+00:00",
+  "count": 1,
+  "projects": [
+    {
+      "id": 3279950,
+      "title": "Оставить отзывы на доске объявлений",
+      "url": "https://kwork.ru/projects/3279950",
+      "description": "Здравствуйте, нужно оставить живой максимально подробный отзыв с фото(до и после) на доске объявлений ( оказание строительных услуг).",
+      "price": 500,
+      "max_budget": 1500,
+      "buyer": "ARTEM131111",
+      "buyer_projects": 10,
+      "hire_rate": 43,
+      "offers": 6,
+      "time_left": "1 д. 16 ч.",
+      "files": [],
+      "external_links": [],
+      "source_page": 1
+    }
+  ]
 }
