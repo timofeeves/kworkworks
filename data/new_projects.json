@@ -1,5 +1,22 @@
 {
-  "scraped_at": "2026-12-20T23:25:33+00:00",
-  "count": 0,
-  "projects": []
+  "scraped_at": "2026-12-21T01:36:54+00:00",
+  "count": 1,
+  "projects": [
+    {
+      "id": 3280061,
+      "title": "Сделать озвучку для ролика на минуту",
+      "url": "https://kwork.ru/projects/3280061",
+      "description": "Скину подготовленный текст с историей, нужно его красиво озвучить желательно женским голосом и наложить какую то снежную тему",
+      "price": 500,
+      "max_budget": 1500,
+      "buyer": "annamaryaq",
+      "buyer_projects": 7,
+      "hire_rate": 100,
+      "offers": 4,
+      "time_left": "23 ч. 33 мин.",
+      "files": [],
+      "external_links": [],
+      "source_page": 1
+    }
+  ]
 }
