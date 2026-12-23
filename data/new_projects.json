@@ -1,22 +1,22 @@
 {
-  "scraped_at": "2026-12-23T00:23:41+00:00",
+  "scraped_at": "2026-12-23T03:25:47+00:00",
   "count": 1,
   "projects": [
     {
-      "id": 3280353,
-      "title": "Телеграм бот: Автопостинг новостей",
-      "url": "https://kwork.ru/projects/3280353",
-      "description": "Автоматизация новостей в паблик телеграм.При отклике сразу высылайте ссылки на Ваши подобные работы.",
-      "price": 4000,
-      "max_budget": 12000,
-      "buyer": "mezhgorod",
-      "buyer_projects": 52,
-      "hire_rate": 32,
-      "offers": 66,
-      "time_left": "19 ч. 3 мин.",
+      "id": 3280376,
+      "title": "Менеджер проектов, подбор исполнителя для проектов HR",
+      "url": "https://kwork.ru/projects/3280376",
+      "description": "Менеджер проектов, подбор исполнителя для проектов HRПолучаете задачу проект, реализуете в кворке поиск 1 исполнителя, рассылки \nПосле успешного подбора другие проекты исполнителю и сотрудничество",
+      "price": 500,
+      "max_budget": null,
+      "buyer": "andreidmitriev17647",
+      "buyer_projects": 61,
+      "hire_rate": 43,
+      "offers": 0,
+      "time_left": "22 ч. 59 мин.",
       "files": [],
       "external_links": [],
-      "source_page": 4
+      "source_page": 1
     }
   ]
 }
