@@ -1,5 +1,25 @@
 {
-  "scraped_at": "2026-12-27T07:03:37+00:00",
-  "count": 0,
-  "projects": []
+  "scraped_at": "2026-12-27T07:47:18+00:00",
+  "count": 1,
+  "projects": [
+    {
+      "id": 3276593,
+      "title": "Ролик ИИ для сервиса",
+      "url": "https://kwork.ru/projects/3276593",
+      "description": "Проект: Wild HunterСайт: https://wild-hunter.ru\nYouTube-канал: https://www.youtube.com/@wh_online\nПродолжительность: до 60 секунд\nФормат: короткометражная рекламная история, созданная с использованием нейросетевых технологий и реального интерфейса платформы.",
+      "price": 1000,
+      "max_budget": 3000,
+      "buyer": "vash-tur",
+      "buyer_projects": 101,
+      "hire_rate": 57,
+      "offers": 11,
+      "time_left": "1 д. 13 ч.",
+      "files": [],
+      "external_links": [
+        "https://wild-hunter.ru/",
+        "https://www.youtube.com/@wh_online"
+      ],
+      "source_page": 1
+    }
+  ]
 }
